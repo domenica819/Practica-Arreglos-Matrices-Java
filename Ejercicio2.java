@@ -1,6 +1,6 @@
 
 /**
- * @author Jandry Alejandro Villano Sinchire
+ * @author Domenica Judyth Tuarez Aguilar 
  */
 import java.util.Scanner;
 
